@@ -1,0 +1,19 @@
+
+:root {
+    --primaria: #4f46e5;
+    --secundaria: #7c3aed;
+    --escuro: #0f172a;
+    --claro: #e2e8f0;
+    --vidro: rgba(255, 255, 255, 0.1);
+}
+
+@font-face {
+    font-family: "Dancing";
+    src: url("../SRC/Fonts/Dancing_Script/DancingScript-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../SRC/Fonts/Roboto/Roboto-Italic-VariableFont_wdth\,wght.ttf");
+}
+

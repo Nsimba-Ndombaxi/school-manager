@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Manager</title>
+    <link rel="stylesheet" href="CSS/styles_home.css">
+    <link rel="stylesheet" href="CSS/respon_home.css">
+    <link rel="shortcut icon" href="SRC/Favicon/icone.ico" type="image/x-icon">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <h1>School Manager</h1>
+            <div class="conta-mobile">
+                <img src="SRC/Img/usuario.jpg" alt="">
+            </div>
+        </div>
+        <div class="menu">
+
+            <div class="link">
+                <a href="Home.html"><img src="SRC/Img/home.png" alt=""></a>
+                <span>+6</span>
+            </div>
+
+            <div class="link">
+                <a href="HTML/alunos.html"><img src="SRC/Img/aluno.png" alt=""></a>
+                <span></span>
+            </div>
+
+            <div class="link">
+                <a href="HTML/mensagens.html"><img src="SRC/Img/mensagem2.png" alt=""></a>
+                <span></span>
+            </div>
+
+            <div class="link">
+                <a href="HTML/notificacao.html"><img src="SRC/Img/notificacao.png" alt=""></a>
+                <span>+5</span>
+            </div>
+
+            <div class="link">
+                <a href=""><img src="SRC/Img/estatistica.png" alt=""></a>
+                <span></span>
+            </div>
+
+        </div>
+        <div class="conta">
+            <img src="SRC/Img/usuario.jpg" alt="">
+        </div>
+    </nav>
+
+    <main>
+        <div class="publicacao">
+
+            <div class="card">
+
+                <div class="user">
+                    <img src="SRC/Img/github.jpg" alt="imagem do usuario">
+                    <p>Nsimba Ndombaxi</p>
+                </div>
+                <div class="descricao">
+                    <p>Nós em Malanje fazendo o nosso projecto para a feira de Malanje </p>
+                </div>
+                <div class="imagem">
+                    <img src="SRC/Img/usuario.jpg" alt="imagem da publicacao">
+                </div>
+
+                <div class="icone">
+
+                    <div class="interagir" onclick="gostar('gosto1','num_gostos1')">
+                        <img src="SRC/Img/card_gosto.png" id="gosto1" alt="">
+                        <span id="num_gostos1">679</span>
+                    </div>
+                    <div class="interagir" onclick="mostrar_caixa_comentarios('comen1')">
+                        <img src="SRC/Img/card_msg.png" alt="">
+                        <span id="num_comen1">0</span>
+                    </div>
+                    <div class="interagir">
+                        <a href="tel:+244956807829"> <img src="SRC/Img/card_whatsapp.png" alt=""></a>
+                    </div>
+                    <div class="interagir">
+                        <img src="SRC/Img/card_parti.png" alt="">
+                        <span>27</span>
+                    </div>
+                </div>
+
+                <div class="caixa_comentario" id="comen1" tabindex="0"
+                    onblur="esconder_caixa_comentarios('comen1','escrever_com1')">
+
+                    <div class="comentarios" id="local_comen1">
+                        <div class="comentario">
+                            <img src="SRC/Img/usuario.jpg" alt="">
+                            <p>gostei</p>
+                        </div>
+
+                        <div class="comentario">
+                            <img src="SRC/Img/usuario.jpg" alt="">
+                            <p>gostei muito dessa actividade</p>
+                        </div>
+
+                        <div class="comentario">
+                            <img src="SRC/Img/usuario.jpg" alt="">
+                            <p>gostei muito dessa actividade</p>
+                        </div>
+
+                        <div class="comentario">
+                            <img src="SRC/Img/usuario.jpg" alt="">
+                            <p>gostei muito dessa actividade</p>
+                        </div>
+                        <div class="comentario">
+                            <img src="SRC/Img/usuario.jpg" alt="">
+                            <p>gostei muito dessa actividade</p>
+                        </div>
+
+                        <div class="comentario">
+                            <img src="SRC/Img/usuario.jpg" alt="">
+                            <p>gostei muito hhhhhhhssa actividade</p>
+                        </div>
+
+                    </div>
+
+                    <di class="escrever_com">
+                        <input type="text" id="escrever_com1" placeholder="Escreva o seu comentário">
+                        <button
+                            onclick="enviar_comen('local_comen1','escrever_com1','comen1','num_comen1')">enviar</button>
+                    </di>
+
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+   
+    </div>
+    <script src="JS/script_home.js"></script>
+</body>
+
+</html>

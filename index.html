@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="CSS/styles_login.css">
+    <link rel="shortcut icon" href="SRC/Favicon/icone.ico" type="image/x-icon">
+</head>
+
+<body>
+    <main>
+        <form action="">
+            <h1>Login</h1>
+
+            <div class="inputs">
+                <input type="text" name="processo" id="n_processo" placeholder="Nº de Processo" required>
+            </div>
+
+            <div class="inputs">
+                <input type="password" name="senha" id="semha" placeholder="senha" required>
+            </div>
+
+            <div class="esqueci-senha">
+                <label for="">
+                    <input type="checkbox">
+                    Lembrar a minha senha
+                </label>
+                <a href="#">Esqueci minha senha</a>
+            </div>
+
+            <button type="submit" class="entrar" onclick="verificar()"><a href="Home.html" id="home">Entrar</a></button>
+
+            <div class="sem-conta">
+                <p>Não tem uma conta? <a href="#">Cadastra-se</a></p>
+            </div>
+        </form>
+    </main>
+    <script src="JS/script_login.js"></script>
+</body>
+
+</html>

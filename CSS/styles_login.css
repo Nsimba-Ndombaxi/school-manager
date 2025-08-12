@@ -1,0 +1,119 @@
+* {
+    -webkit-tap-highlight-color: transparent;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+:root {
+    --primaria: #4f46e5;
+    --secundaria: #7c3aed;
+    --escuro: #0f172a;
+    --claro: #e2e8f0;
+    --vidro: rgba(255, 255, 255, 0.1);
+}
+
+@font-face {
+    font-family: "Dancing";
+    src: url("../SRC/Fonts/Dancing_Script/DancingScript-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../SRC/Fonts/Roboto/Roboto-VariableFont_wdth\,wght.ttf");
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background-color: var(--escuro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main {
+    width: 500px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    color: var(--claro);
+    padding: 30px 40px;
+    box-shadow: 0 0 10px var(--primaria);
+
+}
+
+main h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.inputs input {
+    width: 350px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid var(--primaria);
+    background-color: transparent;
+    color: var(--claro);
+    font-size: 16px;
+    outline: none;
+}
+
+.inputs input:hover {
+     border: 2px solid black;
+    background-color: var(--claro);
+    color: black;
+}
+
+.esqueci-senha {
+    display: flex;
+    gap: 30px;
+}
+
+.esqueci-senha a {
+    color: var(--claro);
+}
+
+.esqueci-senha a:hover {
+    color:var(--primaria);
+}
+.esqueci-senha input{
+    accent-color: var(--claro);
+}
+
+
+.entrar{
+    width:200px;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    font-size:16px;
+    cursor: pointer;
+    background-color: var(--primaria);
+    margin:10px;
+}
+
+.entrar:hover{
+    background-color: var(--claro);
+}
+
+.sem-conta a{
+     color: var(--claro);
+}
+
+.sem-conta a:hover{
+     color:var(--primaria);
+}
